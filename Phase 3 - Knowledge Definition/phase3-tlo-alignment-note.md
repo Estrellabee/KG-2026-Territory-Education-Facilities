@@ -106,7 +106,7 @@ GeoFeature                 -> ktlo:openstreetmap_place
 NaturalLandmark            -> ktlo:natural, ktlo:openstreetmap_place
 ```
 
-- entity graph unchanged: **2347 triples**, and every property/class it uses is declared
+- entity graph unchanged: **2347 triples** (2 724 once the 377 `rdfs:label` triples added for display are counted), and every property/class it uses is declared
   by the ontology (no undeclared terms);
 - the competency questions return the same numbers as before the alignment:
   CQ1 Trento → 42 institutions, CQ3 → 162 municipalities with primary schools,
