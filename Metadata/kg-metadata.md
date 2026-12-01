@@ -54,12 +54,12 @@ Rights: public administrative data, redistributed for coursework only.
 
 | Item | Value |
 |---|---|
-| File | `education-facilities-ontology.ttl` (105 triples), `-aligned.ttl` (117 triples), `education-facilities-ontology.owl` (same content, Protégé serialisation) |
+| File | `education-facilities-ontology.ttl` (105 triples), `-aligned.ttl` (117 triples), `education-facilities-ontology.owl` (inception content exported as RDF/XML and opened in Protégé) |
 | Namespace | `http://knowdive.disi.unitn.it/etype#` |
 | Classes | 8 |
 | Object properties | 3 (`has_municipality`, `has_proximity`, `hasEducationalInstitution`) |
 | Data properties | 10 |
-| Subclass axioms | 4 internal, 6 towards the imported fragments |
+| Subclass axioms | 5 internal, 9 towards the imported fragments (6 KTLO, 3 schema.org) |
 | Expressivity | RDFS-level hierarchy, no reasoner used |
 | Serialisation | Turtle (deliverable), OWL/XML (inspection) |
 | Imported fragments | KTLO, LTLO, full schema.org |
@@ -86,7 +86,7 @@ IRI is stable across runs of `build_kg.py`; the labels are regenerated with
 
 | Stage | Tool | Version |
 |---|---|---|
-| cleaning | OpenRefine | 3.10 |
+| cleaning | OpenRefine | 3.10.0 |
 | mapping | Karma | 2.5.2 |
 | ontology inspection | Protégé | 5.6.3 |
 | storage and querying | GraphDB (Graphwise Sandbox) | 11.5.3 |
