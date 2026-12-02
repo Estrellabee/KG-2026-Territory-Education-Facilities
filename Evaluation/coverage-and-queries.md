@@ -14,7 +14,7 @@ the entity layer, `Phase 4 - Entity Definition/cleaned/*.csv` for the inputs.
 | Terminology namespace | `http://knowdive.disi.unitn.it/etype#` |
 | Statements contributed by the ontology | 105 |
 | Statements contributed by the entity file | 2 724 |
-| Statements in the repository (both layers) | 2 829 |
+| Statements in the repository (both layers) | 2 829 with the inception ontology, 2 841 with the aligned one |
 | Entities | 377 |
 | `has_municipality` links | 191 |
 | Count value triples (four counts x 162 municipalities) | 648 |
@@ -89,8 +89,8 @@ This is reported rather than hidden.
 | Dangling `has_municipality` object | 0 |
 | Facilities without a municipality link | 10 (6 institutions, 4 kindergartens), kept on purpose so the loss is measurable |
 | Rows that lost information during the merge | 0 |
-| Repository load | 2 829 statements, `kg2026`, ruleset `empty` (no reasoner) |
-| Query execution | the ten-municipality query above returned in 0.2 s |
+| Repository load | 2 829 statements (105 + 2 724), `kg2026`, ruleset `empty` (no reasoner) |
+| Query execution | the kindergarten-ranking query above (CQ3) returned in 0.2 s |
 
 ## 5. Tools
 
