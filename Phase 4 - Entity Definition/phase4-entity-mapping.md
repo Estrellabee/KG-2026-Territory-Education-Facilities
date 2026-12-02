@@ -117,7 +117,7 @@ Example triples:
 res:municipality/Trento a edu:Municipality ;
     edu:has_name "Trento" ;
     edu:has_istatCode "22205" ;
-    edu:has_area "157.9"^^xsd:decimal ;
+    edu:has_area 157.9 ;
     edu:has_kindergartenCount 41 ;
     edu:has_primarySchoolCount 32 ;
     edu:has_lowerSecondarySchoolCount 13 ;
@@ -167,12 +167,20 @@ SELECT (COUNT(?m) AS ?n) WHERE {
 
 1. **Administrative vintage mismatch.** The commune list reflects the
    municipalities after the 2016 mergers but before 2020 (176 entities), while
-   the counts and the kindergarten directory reflect the current 166. Ten
-   municipalities cannot be reconciled: Strigno, Taio, Transacqua, Tuenno,
-   Vezzano, Vigolo Vattaro (merged before 2020) and Borgo d'Anaunia, Novella,
-   Terre d'Adige, Ville di Fiemme (created in 2020). Six institutions and four
-   kindergartens therefore carry no `has_municipality` link, and the four count rows
-   naming 2020 municipalities were dropped (162 rows per level).
+   the counts and the kindergarten directory reflect the current 166. Two sets of
+   names have to be kept apart. On the list side, fourteen of the 176 rows were
+   suppressed by the mergers of 1 January 2020 (Brez, Cagnò, Carano,
+   Castelfondo, Cloz, Daiano, Faedo, Fondo, Malosco, Nave San Rocco, Revò,
+   Romallo, Varena, Zambana) and four were created by the same reform
+   (Borgo d'Anaunia, Novella, Terre d'Adige, Ville di Fiemme): 176 - 14 + 4 = 166,
+   the number the current tables use. On the data side, ten municipality names
+   occur in the sources but not in the 176 rows: six disappeared in mergers
+   before 2020 and still appear in `institutions.csv` (Strigno, Taio, Transacqua,
+   Tuenno, Vezzano, Vigolo Vattaro), so six institutions carry no
+   `has_municipality` link; four were created in 2020 and appear in the
+   kindergarten directory (Nave San Rocco, Carano, Cloz/Brez, Fondo), so four
+   kindergartens cannot be matched, and the four count rows of each level that
+   name them were dropped (162 rows per level).
 2. **Counts are 2012/13, the directory is current.** For Trento the count table
    reports 41 kindergartens while the directory lists 19 entities: the two
    sources describe different school years. Counts are used for ranking (CQ3)
