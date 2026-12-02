@@ -77,7 +77,7 @@ relations. Reified relations therefore fall through to tier 2.
 |---|---|
 | Ontology triples | 92 → **105** (renamed, then annotated; no structural change) |
 | Aligned ontology triples | 118 → **117** |
-| Knowledge graph triples | **2,347** (identical count) |
+| Knowledge graph triples | **2,347** as produced by the mapping, **2,724** in the delivered file once the 377 `rdfs:label` triples added for display are counted |
 | Entities | 176 Municipality / 47 EducationalInstitution / 153 Kindergarten / 1 HigherEducationInstitution |
 | `has_municipality` links | **191**, all pointing to declared municipalities (0 dangling) |
 | Count value triples | **648** |
