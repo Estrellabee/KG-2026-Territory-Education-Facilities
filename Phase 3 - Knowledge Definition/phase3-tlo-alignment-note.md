@@ -91,7 +91,7 @@ Deliberately **not** aligned, with reasons (these are project extensions):
 Parsing `education-facilities-ontology-aligned.ttl` with rdflib 7.6.0, merging it with the
 three imported fragments:
 
-- aligned ontology: **117 triples** (105 in the inception version + 12 structural axioms: 3 imports, 6 subclass, 3 sub-property);
+aligned ontology: **117 triples** (105 in the inception version + 12 structural axioms: 3 imports, 6 subclass, 3 sub-property; the 6 subclass axioms are the new ones towards the KTLO, and with the three schema.org subclass axioms already present in the inception file the aligned file carries 9 subclass axioms towards the fragments, 14 in all);
 - `owl:imports` resolved to the three fragment IRIs;
 - ancestor check, **8 of 8** project classes land in the expected supplied class:
 
